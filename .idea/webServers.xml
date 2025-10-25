@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="cfaca0f7-b49a-428d-9d29-4479a8ad2b8b" name="qisy">
+        <fileTransfer rootFolder="/home/qisy/PythonWork/PE-SMILES-BERT" accessType="SFTP" host="172.18.144.9" port="20227" sshConfigId="018b74b3-1134-4612-8919-57bdf09fe52e" sshConfig="qisy@172.18.144.9:20227 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
